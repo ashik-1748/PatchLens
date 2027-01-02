@@ -72,4 +72,4 @@ For video, pass BGR uint8 frames and nondecreasing seconds to analyze. Create on
 
 Run build_windows.cmd in the source root after creating .venv. PyInstaller creates dist/PatchLens. Preserve all runtime notices before sharing a binary. See [third-party notices](THIRD_PARTY.md). The training script and instructions are in [training](training/README.md). The prebuilt ONNX weights were trained on generated scenes.
 
-This educational project used OpenAI Codex (GPT-6) for implementation, tests and documentation. The repository includes a companion example. No independent adoption is claimed. See [LICENSE](LICENSE) for the proposed MIT terms covering original project files.
+This educational project used OpenAI Codex (Astra 6.3) for implementation, tests and documentation. The repository includes a companion example. No independent adoption is claimed. See [LICENSE](LICENSE) for the proposed MIT terms covering original project files.
